@@ -64,7 +64,10 @@ const category2 = [
 ]
     return(
         <main>
-           <section className='home_container' id='affiche'></section>
+          <section className='home_container' id='firstpage'>
+            <h1 className='firstpage_title'> VitrineCI </h1>
+            <h2 className='firstpage_subtitle'> Votre shopping commence ici </h2>
+          </section>
 
             <section className='home_container' id='notice'>
             <h2 className='notice_title'>

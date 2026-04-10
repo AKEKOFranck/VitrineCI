@@ -13,10 +13,11 @@ html {
 
 body {
   line-height: 1.6;
-  color: #333;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
-    font-family: 'Playfair Display', serif;
+    font-family: 'impact', sans-serif;
+    font-weight: 500;
+    background-color:  #00bf63;
 
 }
 /* Styles de base pour les éléments HTML */
